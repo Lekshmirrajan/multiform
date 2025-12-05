@@ -1,0 +1,78 @@
+/* Center the form container */
+.regform-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f4f8;
+  font-family: Arial, sans-serif;
+}
+
+/* Form box styling */
+.regform-box {
+  background-color: #d4edda; /* soft green */
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Heading */
+.regform-box h2 {
+  color: #155724;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+/* Labels */
+.regform-box label {
+  display: block;
+  text-align: left;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #155724;
+}
+
+/* Input fields */
+.regform-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 2px solid #a3cfbb;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+/* Input focus effect */
+.regform-box input:focus {
+  border-color: #28a745;
+  box-shadow: 0 0 5px rgba(40, 167, 69, 0.5);
+}
+
+/* Submit button */
+.regform-box button {
+  width: 100%;
+  padding: 12px;
+  background-color: #28a745;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.regform-box button:hover {
+  background-color: #218838;
+}
+
+/* Success message */
+.success-msg {
+  color: #155724;
+  font-weight: bold;
+  margin-top: 15px;
+}
